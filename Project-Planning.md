@@ -1,9 +1,9 @@
 ## Objectives
 ### Evaluation Framework
-*  To create and open-source **evaluation framework** (including a corresponding set of technical specifications and testing procedures) for portable ventilators.
+*  To create an open-source **evaluation framework** (including a corresponding set of technical specifications and testing procedures) for portable ventilators.
 	* Include all relevant Health Canada, FDA, ISO, CE requirements.
 	* Include human factors requirements and evaluation framework.
-	* Start with search for any similar or relevant open projects that we can build on or collaborate with. The Ventilators for Canadians consortium is likely developing something along these lines and if they are doing it in the open we need not reinvent the wheel. (I have emailed them; will let you know when I hear back)
+	* Start with a search for any similar or relevant open projects that we can build on or collaborate with. The Ventilators for Canadians consortium is likely developing something along these lines and if they are doing it in the open we need not reinvent the wheel. (I have emailed them; will let you know when I hear back)
 	* Outputs:
 		* Technical Specifications Document with references to sources and justifications/explanations
 		* Testing Procedures Document
