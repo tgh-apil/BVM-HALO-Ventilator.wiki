@@ -16,3 +16,8 @@
 	* Compliant with specifications above
 	* Implement BVM-HALO controller in this
 	* Develop controller with basic pressure feedback  
+
+## Potentially related projects / resources
+* [**OpenLung Emergency Medical Ventilator**](https://gitlab.com/open-source-ventilator/ventilator/OpenLung) - A BVM based design but includes specification documentation and a fair bit of content on a controller system. 
+* [Ventilators for Canadians (Private Consortium)](https://ventilatorsforcanadians.com)
+* [A review of open source ventilators for COVID-19 and future pandemics - version 2; peer review: 3 approved](https://f1000research.com/articles/9-218)
