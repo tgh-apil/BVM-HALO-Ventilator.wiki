@@ -1,0 +1,18 @@
+## Objectives
+### Evaluation Framework
+*  To create and open-source **evaluation framework** (including a corresponding set of technical specifications and testing procedures) for portable ventilators.
+	* Include all relevant Health Canada, FDA, ISO, CE requirements.
+	* Include human factors requirements and evaluation framework.
+	* Start with search for any similar or relevant open projects that we can build on or collaborate with. The Ventilators for Canadians consortium is likely developing something along these lines and if they are doing it in the open we need not reinvent the wheel. (I have emailed them; will let you know when I hear back)
+	* Outputs:
+		* Technical Specifications Document with references to sources and justifications/explanations
+		* Testing Procedures Document
+		* Systematic review and evaluation of existing open-source designs using testing procedures developed.
+
+### Ventilator Controller Platform
+* To create an open-source framework for a **ventilator controller** that is agnostic to specific actuators and flexible enough to operate everything from BVM-HALO to a full ICU ventilator
+	* Review existing OS projects 
+	* Include hardware and software
+	* Compliant with specifications above
+	* Implement BVM-HALO controller in this
+	* Develop controller with basic pressure feedback  
