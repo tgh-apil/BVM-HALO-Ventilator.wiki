@@ -1,9 +1,8 @@
 Welcome to the BVM-HALO-Ventilator wiki!
-
+# [[Project Planning]]
 # Background Data
 ## Global ventilator supply pre- and post-COVID-19 pandemic
 Global ventilator availability is in the context of the more general distribution of medical device technology. 
-
 ### Data sources
 #### World Health Organization
 1. [World Health Organization. Local Production and Technology Transfer to Increase Access to Medical Devices - Addressing the barriers and challenges in low- and middle-income countries. 2012.](https://www.who.int/medical_devices/publications/loc-prod_tech-transfer/en/) 
