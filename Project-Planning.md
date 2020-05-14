@@ -21,5 +21,6 @@
 * [**OpenLung Emergency Medical Ventilator**](https://gitlab.com/open-source-ventilator/ventilator/OpenLung) - A BVM based design but includes specification documentation and a fair bit of content on a controller system. 
 * [Ventilators for Canadians (Private Consortium)](https://ventilatorsforcanadians.com)
 * [A review of open source ventilators for COVID-19 and future pandemics - version 2; peer review: 3 approved](https://f1000research.com/articles/9-218)
+* [Mechanical Ventilator Milano](http://mvm.care/)
 * [CoVent-19 Challenge](https://www.coventchallenge.com)
 
