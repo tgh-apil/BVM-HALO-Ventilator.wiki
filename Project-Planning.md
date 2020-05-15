@@ -19,6 +19,7 @@
 
 ## Potentially related projects / resources
 * [**OpenLung Emergency Medical Ventilator**](https://gitlab.com/open-source-ventilator/ventilator/OpenLung) - A BVM based design but includes specification documentation and a fair bit of content on a controller system. 
+* [OEDK Rice University](http://oedk.rice.edu/Sys/PublicProfile/47585242/1063096)
 * [Mark 19](https://www.mark-19.com/)
 * [Mechanical Ventilator Milano](http://mvm.care/)
 * [Ventilators for Canadians (Private Consortium)](https://ventilatorsforcanadians.com)
